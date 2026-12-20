@@ -1,0 +1,7 @@
+[
+  "test_gom_chuyen.py::test_khac_gom_du_va_dung_cuoi",
+  "test_gom_chuyen.py::test_khong_co_khac_khi_khong_can",
+  "test_gom_chuyen.py::test_moi_quan_mot_list_rieng",
+  "test_gom_chuyen.py::test_nhieu_chuyen",
+  "test_gom_chuyen.py::test_quan_dong_nhat"
+]
